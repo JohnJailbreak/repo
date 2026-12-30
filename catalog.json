@@ -1,0 +1,14 @@
+[
+  {
+    "project": "aquaman",
+    "package": "com.johnjailbreak.aquaman",
+    "icon": "aquaman.png",
+    "summary": "Shower Mode filters stray water touches while you use your iPhone with wet fingers.",
+    "compatibility": "iOS 16 or later",
+    "notes": [
+      "Experimental input filter. Start with a dry, unplugged phone. Software cannot protect your device from water damage.",
+      "Restart userspace after installation. Open Settings → Aquaman → Startup check and confirm that the screen report count increases.",
+      "Press Volume Up, then Volume Down within one second to switch modes. CCSupport is optional for the Control Center button."
+    ]
+  }
+]

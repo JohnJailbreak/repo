@@ -1,0 +1,7 @@
+/build/
+/public/
+/.cache/
+*.deb
+__pycache__/
+.DS_Store
+.env
