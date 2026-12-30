@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f6f2">
+  <meta name="description" content="Add the John Jailbreak source to Sileo to install and update rootless iPhone tweaks on Dopamine.">
+  <title>John Jailbreak · Sileo source</title>
+  <link rel="canonical" href="{{source}}">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="CydiaIcon@3x.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <div class="intro">
+      <div class="brand"><img alt="" src="mark.svg" width="44" height="44"><span>Rootless repo</span></div>
+      <h1>John Jailbreak</h1>
+      <p>Install and update iPhone tweaks through Sileo on Dopamine.</p>
+      <a class="add" href="sileo://source/{{source}}">
+        <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg>
+        Add to Sileo
+      </a>
+      <div class="source">
+        <code id="url">{{source}}</code>
+        <button type="button" hidden aria-label="Copy source URL" title="Copy source URL">
+          <svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="8" y="8" width="13" height="13" rx="3"/>
+            <path d="M16 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2"/>
+          </svg>
+          <span>Copy</span>
+        </button>
+      </div>
+      <span role="status" class="status"></span>
+    </div>
+    <aside>
+      <img src="source.png" width="185" height="185" alt="QR code for the John Jailbreak source page">
+      <span>Scan with your iPhone</span>
+    </aside>
+  </header>
+  <section aria-labelledby="tweaks">
+    <div class="section-head">
+      <h2 id="tweaks">Available tweaks</h2>
+      <a href="https://github.com/JohnJailbreak/repo">
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10a3 3 0 0 1 3 3v15H7a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3Zm13 12H7a3 3 0 0 0-3 3M8 7h6"/></svg>
+        GitHub
+      </a>
+    </div>
+    {{tweaks}}
+  </section>
+  <section class="help" aria-labelledby="help">
+    <h2 id="help">Using the source</h2>
+    <details>
+      <summary>How do I add it manually?</summary>
+      <p>Copy the source URL above. In Sileo, open <b>Sources</b>, tap <b>+</b>, paste the URL and confirm.
+         Wait for the refresh, then find a tweak in <b>Search</b>.</p>
+    </details>
+    <details>
+      <summary>How do updates work?</summary>
+      <p>Keep <b>Auto Refresh Sources</b> on in Sileo or pull down in <b>Sources</b>.
+         When a new version shows up in <b>Packages</b>, choose <b>Upgrade</b> or <b>Upgrade All</b> and confirm.</p>
+      <p>Already installed a rootless Deb from a project’s GitHub release? You can keep it.
+         Sileo matches updates by package ID and version.</p>
+    </details>
+  </section>
+</main>
+</body>
+</html>

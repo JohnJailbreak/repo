@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="John Jailbreak">
+  <rect width="100" height="100" rx="24" fill="#c3fb55"/>
+  <g fill="none" stroke="#151814" stroke-width="12" transform="translate(8) skewX(-10)">
+    <path d="M25 28h17v31a13 13 0 0 1-26 0v-2"/>
+    <path d="M65 28h17v31a13 13 0 0 1-26 0v-2"/>
+  </g>
+</svg>
